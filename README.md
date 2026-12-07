@@ -134,7 +134,7 @@ cisco-vlan-lab/
 
 <div align="center">
 
-**Amine EL-marzouqi | Technicien Spécialisé en Systèmes et Réseaux**
+**Amine EL-marzouqy | Technicien Spécialisé en Systèmes et Réseaux**
 
 *Lab réalisé sous Cisco Packet Tracer.*
 
